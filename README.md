@@ -38,7 +38,7 @@
 
 <!-- ===================== ABOUT ===================== -->
 
-<h2 align="center">⚡ ABOUT ME</h2>
+<h2 align="center">⚡ ОБО МНЕ</h2>
 
 ```typescript
 const developer = {
@@ -91,7 +91,7 @@ const developer = {
 
 <!-- ===================== TECH STACK ===================== -->
 
-<h2 align="center">🛠️ TECH ARSENAL</h2>
+<h2 align="center">🛠️ ТЕХНИЧЕСКИЙ СТЕК</h2>
 
 <div align="center">
 
@@ -144,7 +144,7 @@ const developer = {
 
 <!-- ===================== ENGINEERING ===================== -->
 
-<h2 align="center">🏗️ FROM IDEA TO PRODUCTION</h2>
+<h2 align="center">🏗️ ОТ ИДЕИ ДО ПРОДА</h2>
 
 <div align="center">
 
@@ -178,7 +178,7 @@ flowchart TD
 
 <!-- ===================== PROJECTS ===================== -->
 
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<h2 align="center">🚀 ПРОЕКТЫ</h2>
 
 <table>
 <tr>
@@ -290,7 +290,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 <!-- ===================== RESEARCH ===================== -->
 
-<h2 align="center">🔬 RESEARCH & ENGINEERING</h2>
+<h2 align="center">🔬 НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ И ИНЖЕНЕРНЫЕ РАБОТЫ</h2>
 
 ### React Performance Optimization
 
@@ -321,7 +321,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 <!-- ===================== GITHUB ANALYTICS ===================== -->
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">📊 GITHUB АНАЛИТИКА</h2>
 
 <div align="center">
 
@@ -349,7 +349,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 <!-- ===================== PRINCIPLES ===================== -->
 
-<h2 align="center">💻 DEVELOPMENT MINDSET</h2>
+<h2 align="center">💻 МЫШЛЕНИЕ</h2>
 
 <div align="center">
 
@@ -378,7 +378,7 @@ It's about understanding systems, solving real problems and delivering products 
 
 <!-- ===================== CONTACTS ===================== -->
 
-<h2 align="center">🌐 LET'S CONNECT</h2>
+<h2 align="center">🌐 ДАВАЙТЕ СВЯЖЕМСЯ</h2>
 
 <div align="center">
 
