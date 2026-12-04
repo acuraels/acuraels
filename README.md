@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:1a1b4b,100:00d9ff&text=DANIIL%20USTINOV&fontColor=ffffff&fontSize=48&fontAlignY=43&desc=FULL-STACK%20DEVELOPER%20%7C%20DEVOPS%20%7C%20SOFTWARE%20ENGINEERING&descSize=15&descAlignY=63&animation=fadeIn&stroke=00d9ff&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:1a1b4b,100:00d9ff&text=DANIIL%20USTINOV&fontColor=ffffff&fontSize=48&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20SYSTEMS%20ANALYSIS%20%7C%20FULL-STACK&descSize=15&descAlignY=63&animation=fadeIn&stroke=00d9ff&strokeWidth=1"/>
 
 <a href="https://github.com/acuraels">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=00D9FF&center=true&vCenter=true&repeat=true&width=750&height=55&lines=Building+software+from+idea+to+production;Frontend+%2B+Backend+%2B+Infrastructure;React+%7C+TypeScript+%7C+Python+%7C+Node.js;Docker+%7C+Linux+%7C+PostgreSQL+%7C+CI%2FCD;Turning+complex+problems+into+working+products" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=00D9FF&center=true&vCenter=true&repeat=true&width=750&height=55&lines=Building+software+from+idea+to+production;Frontend+%2B+Backend+%2B+Infrastructure;React+%7C+TypeScript+%7C+Python+%7C+Node.js;Docker+%7C+Linux+%7C+PostgreSQL+%7C+CI%2FCD;Turning+complex+problems+into+working+products;Business+Analysis+%2B+Systems+Design" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -48,8 +48,10 @@ const developer = {
   name: "Daniil Ustinov",
   username: "@acuraels",
 
-  role: "Full-Stack Developer",
+  role: "Full-Stack Developer & Analyst",
   focus: [
+    "Systems & Business Analysis",
+    "Requirements & System Design",
     "Web Development",
     "Backend Engineering",
     "DevOps & Infrastructure",
@@ -63,22 +65,25 @@ const developer = {
   },
 
   experience: [
+    "Requirements analysis & customer collaboration",
     "Commercial web development",
     "Corporate applications",
     "Production deployment",
     "Team collaboration & code review",
   ],
 
-  philosophy: "Build. Deploy. Improve.",
+  philosophy: "Analyze. Design. Build. Deploy. Improve.",
 };
 ```
 
-Привет! Я **Даниил**, full-stack разработчик и студент 4 курса направления **«Программная инженерия» УрФУ**.
+Привет! Я **Даниил**, full-stack разработчик и аналитик, студент 4 курса направления **«Программная инженерия» УрФУ**.
 
-Разрабатываю веб-приложения и цифровые продукты: от проектирования интерфейсов и серверной логики до баз данных, инфраструктуры, развёртывания и поддержки в production.
+Анализирую потребности бизнеса и пользователей, проектирую информационные системы и разрабатываю цифровые продукты: от сбора требований, моделирования процессов и проектирования интерфейсов и серверной логики до баз данных, инфраструктуры, развёртывания и поддержки в production.
 
-Начинал с frontend, а сейчас работаю на стыке **frontend, backend, DevOps и продуктовой разработки**.
+Начинал с frontend, а сейчас развиваюсь на стыке **системного и бизнес-анализа, frontend, backend, DevOps и продуктовой разработки**.
 
+- 📋 **Systems & Business Analysis:** анализ требований, бизнес-логики, пользовательских сценариев и моделирование информационных систем.
+- 📊 **Product Analytics:** анализ потребностей пользователей, продуктовых гипотез и метрик.
 - 🏗️ **Full-cycle development:** архитектура, API, базы данных, интерфейсы, deployment.
 - 🐳 **Infrastructure:** Linux, Docker, Docker Compose, Nginx, VPS, CI/CD.
 - 🧠 **AI & LLM:** интеграция AI-сервисов, LLM-сценарии и прикладные AI-продукты.
@@ -92,6 +97,19 @@ const developer = {
 <h2 align="center">🛠️ TECH ARSENAL</h2>
 
 <div align="center">
+
+### Analysis & System Design
+
+<img src="https://img.shields.io/badge/UML-06b6d4?style=for-the-badge&labelColor=111827" alt="UML"/>
+<img src="https://img.shields.io/badge/BPMN-8b5cf6?style=for-the-badge&labelColor=111827" alt="BPMN"/>
+<img src="https://img.shields.io/badge/ERD-06b6d4?style=for-the-badge&labelColor=111827" alt="ERD"/>
+<img src="https://img.shields.io/badge/ArchiMate-8b5cf6?style=for-the-badge&labelColor=111827" alt="ArchiMate"/>
+
+`Requirements Analysis` · `AS-IS / TO-BE` · `User Stories` · `Use Cases`
+
+`API & Data Modeling` · `Acceptance Criteria` · `PlantUML` · `Archi`
+
+<br/>
 
 ### Frontend Engineering
 
@@ -135,7 +153,7 @@ const developer = {
 
 ```mermaid
 flowchart TD
-    A["💡 Idea & Requirements"] --> B["🎨 UI / UX"]
+    A["💡 Business Needs & Requirements"] --> B["🎨 UI / UX"]
     B --> C["⚛️ Frontend"]
     C --> D["⚙️ Backend & REST API"]
     D --> E[("🗄️ PostgreSQL")]
@@ -155,7 +173,7 @@ flowchart TD
     style I fill:#111827,stroke:#06b6d4,color:#ffffff
 ```
 
-**I don't just write code — I build and deliver working software.**
+**I don't just write code — I analyze problems, design solutions and deliver working software.**
 
 </div>
 
@@ -175,8 +193,10 @@ flowchart TD
 
 Полноценный коммерческий веб-проект для компании «Спецметмаш».
 
-Самостоятельно реализовал полный цикл разработки:
+Самостоятельно реализовал полный цикл анализа, проектирования и разработки:
 
+- Анализ потребностей бизнеса, требований заказчика и пользовательских сценариев
+- Проектирование модели данных, бизнес-логики и интеграции с Excel
 - Каталог металлопроката и SEO-страницы
 - Backend, PostgreSQL и административная панель
 - Импорт и обновление товаров из Excel
@@ -201,6 +221,7 @@ flowchart TD
 
 AI-сервис для подбора грантов, конкурсов и возможностей.
 
+- Анализ пользовательских сценариев и продуктовых требований
 - Разработка React/TypeScript интерфейсов
 - Интеграция backend через REST API
 - AI/LLM-сценарии
@@ -227,6 +248,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 Платформа для поиска грантов, конкурсов и возможностей.
 
+- Проработка пользовательских сценариев поиска и персонализированного подбора
 - Интерфейсы поиска и фильтрации
 - Карточки, дедлайны и статусы
 - Интеграция AI-рекомендаций
@@ -251,6 +273,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 Работа над внутренней корпоративной системой в существующем monorepo.
 
+- Изучение бизнес-логики и архитектуры существующей корпоративной системы
 - React, TypeScript, Redux/redux-saga
 - Корпоративная дизайн-система Figura
 - Разработка и улучшение интерфейсов
@@ -280,7 +303,7 @@ AI-сервис для подбора грантов, конкурсов и во
 
 Исследовал влияние `React.lazy`, `dynamic import()`, `code splitting`, `WebP` и `lazy loading` на производительность React SPA.
 
-Для эксперимента создал тестовое приложение и сравнил четыре production-конфигурации с помощью Lighthouse.
+Для эксперимента создал тестовое приложение и сравнил четыре production-конфигурации с помощью Lighthouse. Анализировал метрики, сопоставлял результаты и оценивал влияние оптимизаций.
 
 <div align="center">
 
@@ -362,7 +385,7 @@ It's about understanding systems, solving real problems and delivering products 
 
 <div align="center">
 
-Открыт к интересным IT-проектам, профессиональному сотрудничеству и новым возможностям в разработке.
+Открыт к интересным IT-проектам, профессиональному сотрудничеству и новым возможностям в системном и бизнес-анализе, продуктовой аналитике и разработке.
 
 <br/><br/>
 
