@@ -22,9 +22,6 @@
 
 <br/><br/>
 
-<a href="https://acuraels.github.io/dan-portfolio">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
 <a href="https://t.me/acuraels">
   <img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
@@ -394,9 +391,6 @@ It's about understanding systems, solving real problems and delivering products 
 </a>
 <a href="mailto:daniil.rib@mail.ru">
 <img src="https://img.shields.io/badge/Email-Send_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://acuraels.github.io/dan-portfolio">
-<img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
