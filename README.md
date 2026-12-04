@@ -170,7 +170,7 @@ flowchart TD
     style I fill:#111827,stroke:#06b6d4,color:#ffffff
 ```
 
-**I don't just write code — I analyze problems, design solutions and deliver working software.**
+**Я не просто пишу код — я анализирую задачи, проектирую решения и создаю работающее ПО.**
 
 </div>
 
